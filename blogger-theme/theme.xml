@@ -270,6 +270,13 @@ html,body{overflow-x:hidden}
 .contact-wrap input:focus,.contact-wrap textarea:focus{border-color:var(--gold);outline:none}
 .contact-form-success-message{color:var(--gold)}.contact-form-error-message{color:#e08a7a}
 .menu ul{gap:18px}
+.gh-strip{padding:22px 0 24px;border-bottom:1px solid var(--line)}
+.gh-strip .gh-head{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:12px}
+.gh-strip .gh-head b{font-family:var(--serif);font-weight:normal;color:var(--paper);font-size:1.05rem}
+.gh-links{display:flex;flex-wrap:wrap;gap:8px}
+.gh-links a{border:1px solid var(--line);color:var(--text);padding:7px 12px;font-size:.84rem;text-decoration:none;line-height:1.2}
+.gh-links a:hover,.gh-links a:focus{border-color:var(--gold);color:var(--gold)}
+.gh-links a small{color:var(--muted);margin-left:6px;font-size:.74rem}
 ]]></b:skin>
 </head>
 <body>
@@ -317,6 +324,26 @@ html,body{overflow-x:hidden}
 <a class="tile tile-sound" href="#works" data-pick="music"><i class="bars" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></i><span><span class="lang-ka">მუსიკა</span><span class="lang-en">Music</span></span></a>
 <a class="tile" href="#latest"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj53iCPs68d4dnWGED_EfwmQPrSp5COxuDoQfB2ODr9JKwK5ZkIoySGg6hwqtVuyI_vWUoAEdCj8yCi-67gpax7MhUNIzctYcEcKm_0kMHsIKmTermorrt7Dtzohg8NtnwbphmP7sA7bFTUVkuMokvWhFv04mXR7svlA1fuLkYtijQ-YoiL5eL3cEjChhUN/w628-h419/ChatGPT%20Image%20Feb%2026,%202026,%2008_10_24%20PM.png" alt="ILLUMINISMO articles"/><span><span class="lang-ka">სტატიები</span><span class="lang-en">Articles</span></span></a>
 </div>
+</section>]]></b:widget-setting>
+      </b:widget-settings>
+      <b:includable id='main'><data:content/></b:includable>
+    </b:widget>
+    <b:widget id='HTML918' locked='false' title='On GitHub' type='HTML' version='2' visible='true'>
+      <b:widget-settings>
+        <b:widget-setting name='content'><![CDATA[<section class="gh-strip" id="github">
+<div class="gh-head"><b><span class="lang-ka">ინტერაქტიული გვერდები</span><span class="lang-en">Interactive pages</span></b><span class="muted"><span class="lang-ka">10 გვერდი · illuminismo.github.io</span><span class="lang-en">10 pages · illuminismo.github.io</span></span></div>
+<nav class="gh-links" aria-label="ILLUMINISMO on GitHub">
+<a href="https://illuminismo.github.io/atlas/" target="_blank" rel="noopener"><span class="lang-ka">ცოცხალი ატლასი</span><span class="lang-en">Living Atlas</span><small>3D</small></a>
+<a href="https://illuminismo.github.io/greek-tarot/" target="_blank" rel="noopener"><span class="lang-ka">ბერძნული ტარო</span><span class="lang-en">Greek Tarot</span><small>78</small></a>
+<a href="https://illuminismo.github.io/indian-tarot/" target="_blank" rel="noopener"><span class="lang-ka">ინდური ტარო</span><span class="lang-en">Indian Tarot</span><small>78</small></a>
+<a href="https://illuminismo.github.io/norse-tarot/" target="_blank" rel="noopener"><span class="lang-ka">სკანდინავიური ტარო</span><span class="lang-en">Norse Tarot</span><small>78</small></a>
+<a href="https://illuminismo.github.io/amirani/" target="_blank" rel="noopener"><span class="lang-ka">ამირანი — ცეცხლის ფასი</span><span class="lang-en">Amirani — The Price of Fire</span><small>KA / EN</small></a>
+<a href="https://illuminismo.github.io/amirani/returning-fire/" target="_blank" rel="noopener"><span class="lang-ka">Amirani — The Returning Fire</span><span class="lang-en">Amirani — The Returning Fire</span><small>EN</small></a>
+<a href="https://illuminismo.github.io/historia/" target="_blank" rel="noopener"><span class="lang-ka">HISTORIA Journey</span><span class="lang-en">HISTORIA Journey</span><small>3D</small></a>
+<a href="https://illuminismo.github.io/historia/claim-atlas/" target="_blank" rel="noopener"><span class="lang-ka">Claim Atlas</span><span class="lang-en">Claim Atlas</span><small>E0–E5</small></a>
+<a href="https://illuminismo.github.io/historia/verdict/" target="_blank" rel="noopener"><span class="lang-ka">The Verdict</span><span class="lang-en">The Verdict</span><small>104</small></a>
+<a href="https://illuminismo.github.io/portfolio/" target="_blank" rel="noopener"><span class="lang-ka">პორტფოლიო</span><span class="lang-en">Portfolio</span></a>
+</nav>
 </section>]]></b:widget-setting>
       </b:widget-settings>
       <b:includable id='main'><data:content/></b:includable>
